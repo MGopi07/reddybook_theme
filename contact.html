@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description"
+    content="Contact Us — Reddy Book Exchange. Reach our support desk 24/7 via WhatsApp, Telegram, or submit a message online.">
+  <title>Contact Us — Reddy Book Exchange</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+  <style>
+    /* Contact Form success card overlay */
+    .form-success-wrapper {
+      position: absolute;
+      inset: 0;
+      background: rgba(18, 4, 31, 0.98);
+      border-radius: 20px;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      text-align: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .form-success-wrapper.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Header -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="IMG/Logo.png" alt="Reddy Book">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav"
+        aria-controls="mobileNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="desktopNav">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="games.html">Games</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="d-none d-lg-block">
+        <a href="https://wa.me/919999999999" target="_blank" class="btn btn-gold d-inline-flex align-items-center gap-2">
+          Sign Up Now <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+    <div class="offcanvas-header">
+      <img src="IMG/Logo.png" alt="Reddy Book" style="height:36px">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-2 pt-4">
+      <a class="nav-link" href="index.html" data-bs-dismiss="offcanvas">Home</a>
+      <a class="nav-link" href="about.html" data-bs-dismiss="offcanvas">About us</a>
+      <a class="nav-link" href="services.html" data-bs-dismiss="offcanvas">Services</a>
+      <a class="nav-link" href="blog.html" data-bs-dismiss="offcanvas">Blog</a>
+      <a class="nav-link" href="games.html" data-bs-dismiss="offcanvas">Games</a>
+      <a class="nav-link active" href="contact.html" data-bs-dismiss="offcanvas">Contact</a>
+      <hr style="border-color:rgba(255,213,74,.15)">
+      <a href="https://wa.me/919999999999" target="_blank" class="btn btn-gold mt-2" data-bs-dismiss="offcanvas">Sign Up Now</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Hero Section -->
+    <section class="page-hero">
+      <div class="particles-container" id="heroParticles" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index:10">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 text-center text-lg-start reveal-left">
+            <span class="section-tag mb-3">📞 Connect Instantly</span>
+            <h1 class="mb-4" style="font-size:clamp(2rem, 5vw, 3.8rem); font-family:var(--font-heading); font-weight:900;">
+              GET IN TOUCH <span class="gold-text">WITH US</span>
+            </h1>
+            <p style="color:var(--text-dim); font-size:1.1rem; line-height:1.7; max-width:540px;" class="mb-4">
+              Get 24/7/365 assistance. Reach our support agents via WhatsApp, Telegram, or email. Submit your message through our secure online form.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+              <a href="https://wa.me/919999999999" target="_blank" class="btn btn-gold px-4 py-3">
+                <i class="bi bi-whatsapp"></i> Live WhatsApp Chat
+              </a>
+              <a href="#contact-form-section" class="btn btn-outline-gold px-4 py-3">Online Request</a>
+            </div>
+          </div>
+          <div class="col-lg-5 text-center reveal-right">
+            <div class="glass-card p-4 bordergold" style="max-width:400px; margin:0 auto;">
+              <h4 class="gold-text mb-3" style="font-family:var(--font-heading); font-weight:800;">SUPPORT METRICS</h4>
+              <p style="color:var(--text-muted); font-size:0.9rem;" class="mb-0">
+                Average reply time is under 30 seconds on WhatsApp, and under 5 minutes on Telegram.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Channels Section -->
+    <section class="py-5" style="background: rgba(13, 4, 25, 0.5)">
+      <div class="container py-4">
+        <div class="row g-4">
+          <!-- WhatsApp Support -->
+          <div class="col-lg-4 col-md-6">
+            <div class="glass-card p-4 h-100 reveal-up" style="transition-delay: 0.1s">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="contact-item-icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+                <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-0">WhatsApp Support</h4>
+              </div>
+              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+                Use WhatsApp for instant setup of your Betting ID, deposits, credit additions, and rapid 2-minute auto-withdrawals.
+              </p>
+              <a href="https://wa.me/919999999999" target="_blank" class="btn btn-outline-gold w-100 py-2">Start Live Chat</a>
+            </div>
+          </div>
+          <!-- Telegram Channel -->
+          <div class="col-lg-4 col-md-6">
+            <div class="glass-card p-4 h-100 reveal-up" style="transition-delay: 0.2s">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="contact-item-icon">
+                  <i class="bi bi-telegram"></i>
+                </div>
+                <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-0">Telegram Channel</h4>
+              </div>
+              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+                Join our Telegram channel to receive betting prediction sheets, match fix fixtures, live odds shifts, and special loyalty offers.
+              </p>
+              <a href="https://wa.me/919999999999" target="_blank" class="btn btn-outline-gold w-100 py-2">Join Official Channel</a>
+            </div>
+          </div>
+          <!-- Email Support -->
+          <div class="col-lg-4 col-md-12">
+            <div class="glass-card p-4 h-100 reveal-up" style="transition-delay: 0.3s">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="contact-item-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-0">Email Support</h4>
+              </div>
+              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+                Send us an email for institutional business proposals, payment verification disputes, and marketing inquiries.
+              </p>
+              <a href="mailto:support@reddybook.club" class="btn btn-outline-gold w-100 py-2">Send Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Contact Form Section -->
+    <section id="contact-form-section" class="py-5">
+      <div class="container py-4">
+        <div class="text-center mb-5 reveal-up">
+          <span class="section-tag">✍️ Drop Us A Line</span>
+          <h2 class="mb-3" style="font-size:clamp(1.8rem,4vw,3rem)">SUBMIT A <span class="gold-text">REQUEST</span></h2>
+          <p style="color:var(--text-muted);max-width:550px;margin:0 auto">
+            Need support but not on WhatsApp? Fill out this secure form and an agent will reply via email.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="glass-card p-4 p-md-5 position-relative reveal-up" style="border-radius:20px;">
+              <!-- Success Message Overlay -->
+              <div class="form-success-wrapper" id="formSuccessOverlay">
+                <div class="mb-3 text-success" style="font-size:3.5rem;">
+                  <i class="bi bi-patch-check-fill"></i>
+                </div>
+                <h3 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-2">REQUEST SUBMITTED</h3>
+                <p style="color:var(--text-dim); font-size:0.95rem; max-width:480px;" class="mb-4">
+                  We have received your support request! To receive priority assistance and resolve this immediately, click below to chat with an agent on WhatsApp.
+                </p>
+                <div class="d-flex flex-column gap-2 w-100" style="max-width:320px;">
+                  <a id="successWhatsAppBtn" href="#" target="_blank" class="btn btn-gold py-3">
+                    <i class="bi bi-whatsapp"></i> Priority WhatsApp Chat
+                  </a>
+                  <button type="button" class="btn btn-outline-secondary py-2" onclick="resetContactForm()">Submit Another Request</button>
+                </div>
+              </div>
+
+              <!-- Form Body -->
+              <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                <div class="row g-4">
+                  <!-- Name -->
+                  <div class="col-md-6">
+                    <label class="form-label" style="color:var(--text-white); font-weight:600; font-size:0.88rem;">Full Name *</label>
+                    <input type="text" class="form-control form-glass-input" id="formName" placeholder="e.g. Ramesh Kumar" required>
+                  </div>
+                  <!-- Phone -->
+                  <div class="col-md-6">
+                    <label class="form-label" style="color:var(--text-white); font-weight:600; font-size:0.88rem;">WhatsApp Number *</label>
+                    <input type="tel" class="form-control form-glass-input" id="formPhone" placeholder="e.g. +91 99999 99999" required>
+                  </div>
+                  <!-- Subject -->
+                  <div class="col-12">
+                    <label class="form-label" style="color:var(--text-white); font-weight:600; font-size:0.88rem;">Subject *</label>
+                    <select class="form-select form-glass-input" id="formSubject" required>
+                      <option value="" disabled selected>Select a topic</option>
+                      <option value="General Support">General Support / ID Setup</option>
+                      <option value="Payment Settlement">Deposit / Withdrawal Issue</option>
+                      <option value="Account ID Lock">Betting ID Lock / Password Reset</option>
+                      <option value="Business Proposal">Business / Marketing Partnership</option>
+                    </select>
+                  </div>
+                  <!-- Message -->
+                  <div class="col-12">
+                    <label class="form-label" style="color:var(--text-white); font-weight:600; font-size:0.88rem;">Message *</label>
+                    <textarea class="form-control form-glass-input" id="formMessage" rows="5" placeholder="Write your query here..." required></textarea>
+                  </div>
+                  <!-- Submit Button -->
+                  <div class="col-12 text-center mt-4">
+                    <button type="submit" id="formSubmitBtn" class="btn btn-gold btn-lg px-5 py-3 w-100 w-sm-auto">
+                      Submit Support Request
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unified CTA Banner -->
+    <section id="cta-section" class="py-5 text-center position-relative overflow-hidden"
+      >
+      <div class="particles-container" id="ctaParticles" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 10">
+        <div class="glass-card py-5 px-4 max-width-700 mx-auto bordergold reveal-up">
+          <span class="section-tag mb-2">🎁 Welcome Offer</span>
+          <h2 style="font-size:clamp(1.6rem, 4vw, 2.5rem);font-family:var(--font-heading);font-weight:900" class="mb-3">
+            KICKSTART YOUR <span class="gold-text">WINNING STREAK!</span>
+          </h2>
+          <p class="mb-4 mx-auto" style="color:var(--text-dim);max-width:550px">
+            Join today and claim your 100% Welcome Bonus on your very first deposit. Setup takes less than a minute.
+          </p>
+          <a href="https://wa.me/919999999999" target="_blank"
+            class="btn btn-gold btn-lg d-inline-flex align-items-center gap-2 px-5 py-3">
+            <i class="bi bi-whatsapp" style="font-size:1.2rem"></i> Claim Your Bonus Now <i
+              class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5 mb-5">
+        <div class="col-lg-5">
+          <img src="IMG/Logo.png" alt="Reddy Book"
+            style="height:48px;margin-bottom:18px;filter:drop-shadow(0 0 12px rgba(255,213,74,.35))">
+          <p style="color:var(--text-dim);font-size:.88rem;max-width:380px;line-height:1.7">
+            Reddy Book is the industry-leading Sports Betting and Casino Exchange. Back &amp; lay your bets on top
+            leagues with the absolute best liquidity and instant UPI withdrawal times.
+          </p>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="footer-title">Payment Partners</div>
+          <div class="payment-grid">
+            <div class="payment-badge"><i class="bi bi-phone-fill"></i> UPI</div>
+            <div class="payment-badge"><i class="bi bi-bank2"></i> NetBanking</div>
+            <div class="payment-badge"><i class="bi bi-currency-bitcoin"></i> Crypto</div>
+            <div class="payment-badge"><i class="bi bi-credit-card-2-front-fill"></i> Cards</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="footer-title">Customer Support</div>
+          <p style="color:var(--text-dim);font-size:.88rem;line-height:1.7" class="mb-2">
+            Get instant support 24/7/365. Our dedicated customer service agents are ready to assist you.
+          </p>
+          <a href="https://wa.me/919999999999" target="_blank"
+            style="text-decoration:none; color:var(--gold); font-weight:700;">
+            <i class="bi bi-whatsapp"></i> Live Chat Support
+          </a>
+          <br>
+          <span style="color:var(--text-faint); font-size:0.8rem;">Email: support@reddybook.club</span>
+        </div>
+      </div>
+
+      <div class="pt-4 border-top border-secondary border-opacity-25" style="font-size:.78rem;color:var(--text-dim)">
+        <p class="mb-2">⚖️ <strong>Responsible Gaming:</strong> We are committed to responsible gaming. Players must be
+          18+ to register. Play within your limits.</p>
+        <div class="d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 pt-2">
+          <p class="mb-0">© 2026 Reddy Book Exchange. All rights reserved. | Developed by <span class="gold-text">Murali Theme</span></p>
+          <div class="d-flex gap-4">
+            <a href="#" class="footer-link" style="padding:0">Privacy Policy</a>
+            <a href="#" class="footer-link" style="padding:0">Terms &amp; Conditions</a>
+            <a href="#" class="footer-link" style="padding:0">Responsible Play</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.15/dist/lenis.min.js"></script>
+  <script>
+    "use strict";
+
+    // Initialize Lenis smooth scroll
+    const lenis = new Lenis({
+      autoRaf: true
+    });
+
+    // Navbar scroll background change
+    const nav = document.getElementById("mainNavbar");
+    window.addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 60), { passive: !0 });
+
+    // Scroll reveal observer
+    const revObs = new IntersectionObserver(e => {
+      e.forEach(e => {
+        e.isIntersecting && (e.target.classList.add("revealed"), revObs.unobserve(e.target))
+      })
+    }, { threshold: .1, rootMargin: "0px 0px -40px 0px" });
+    document.querySelectorAll(".reveal-up,.reveal-left,.reveal-right").forEach(e => revObs.observe(e));
+
+    // Hero particles generator
+    (function () {
+      const e = document.getElementById("heroParticles");
+      if (e) for (let t = 0; t < 20; t++) {
+        const t = document.createElement("div");
+        t.className = "particle";
+        const n = 4 * Math.random() + 2;
+        t.style.cssText = "width:" + n + "px;height:" + n + "px;left:" + 100 * Math.random() + "%;animation-duration:" + (14 * Math.random() + 10) + "s;animation-delay:-" + 10 * Math.random() + "s;opacity:" + (.5 * Math.random() + .25) + ";", e.appendChild(t)
+      }
+    })();
+
+    // Contact Form Submit Handler
+    window.handleContactSubmit = function(e) {
+      e.preventDefault();
+      
+      const submitBtn = document.getElementById('formSubmitBtn');
+      submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Submitting...';
+      submitBtn.disabled = true;
+      
+      const name = document.getElementById('formName').value;
+      const phone = document.getElementById('formPhone').value;
+      const subject = document.getElementById('formSubject').value;
+      const message = document.getElementById('formMessage').value;
+      
+      setTimeout(() => {
+        // Construct WhatsApp query
+        const text = encodeURIComponent(`Hi Support! I submitted a contact request:\n\nName: ${name}\nWhatsApp: ${phone}\nSubject: ${subject}\nMessage: ${message}`);
+        document.getElementById('successWhatsAppBtn').href = `https://wa.me/919999999999?text=${text}`;
+        
+        // Show success wrapper
+        document.getElementById('formSuccessOverlay').classList.add('active');
+        
+        // Restore button state
+        submitBtn.innerHTML = 'Submit Support Request';
+        submitBtn.disabled = false;
+      }, 1500);
+    };
+
+    window.resetContactForm = function() {
+      document.getElementById('contactForm').reset();
+      document.getElementById('formSuccessOverlay').classList.remove('active');
+    };
+  </script>
+</body>
+
+</html>
