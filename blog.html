@@ -10,19 +10,19 @@
     <script src="JS/tailwind.js"></script>
   <style type="text/tailwindcss">
     @theme {
-      --color-gold: var(--gold);
-      --color-gold-light: var(--gold-light);
-      --color-gold-mid: var(--gold-mid);
-      --color-gold-dark: var(--gold-dark);
-      --color-gold-deep: var(--gold-deep);
-      --color-bg-dark: var(--bg-dark);
-      --color-bg-primary: var(--bg-primary);
-      --color-bg-secondary: var(--bg-secondary);
-      --color-card-bg: var(--card-bg);
-      --color-card-bg-2: var(--card-bg-2);
-      --color-muted: var(--text-muted);
-      --color-dim: var(--text-dim);
-      --color-faint: var(--text-faint);
+      --color-gold: var(--gold-primary);
+      --color-gold-light: var(--gold-bright);
+      --color-gold-mid: var(--gold-primary);
+      --color-gold-dark: var(--gold-primary);
+      --color-gold-deep: var(--gold-primary);
+      --color-bg-dark: var(--bg-layer-a);
+      --color-bg-primary: var(--bg-layer-b);
+      --color-bg-secondary: var(--bg-layer-c);
+      --color-card-bg: var(--bg-card-dark);
+      --color-card-bg-2: var(--bg-card-dark);
+      --color-muted: var(--body-text-gray);
+      --color-dim: var(--body-text-dim);
+      --color-faint: var(--body-text-dim);
 
       --font-heading: var(--font-heading);
       --font-body: var(--font-body);
@@ -39,7 +39,7 @@
 
 <body>
   <!-- Navigation Header -->
-  <nav id="mainNavbar" class="fixed-top w-full z-50">
+  <nav id="mainNavbar" class="w-full z-50">
     <div class="container flex items-center justify-between">
       <a class="navbar-brand" href="index.html">
         <img src="IMG/Logo.png" alt="Reddy Book">
@@ -92,15 +92,14 @@
   <main>
     <!-- Page Hero Section -->
     <section class="page-hero">
-      <div class="particles-container" id="heroParticles" aria-hidden="true"></div>
-      <div class="container position-relative" style="z-index:10">
+            <div class="container position-relative" style="z-index:10">
         <div class="flex flex-wrap -mx-5 gap-y-12 items-center">
           <div class="lg:w-7/12 px-4 text-center lg:text-left reveal-left">
             <span class="section-tag mb-4">✍️ Expert Insights</span>
             <h1 class="mb-6" style="font-size:clamp(2rem, 5vw, 3.8rem); font-family:var(--font-heading); font-weight:900;">
               REDDY BOOK <span class="gold-text">EXCHANGE BLOG</span>
             </h1>
-            <p style="color:var(--text-dim); font-size:1.1rem; line-height:1.7; max-width:540px;" class="mb-6">
+            <p style="color:var(--body-text-dim); font-size:1.1rem; line-height:1.7; max-width:540px;" class="mb-6">
               Elevate your betting capabilities. Read guides, back/lay strategies, and live dealer casino tips written by exchange specialists.
             </p>
             <div class="flex flex-wrap justify-center lg:justify-start gap-3">
@@ -113,7 +112,7 @@
           <div class="lg:w-5/12 px-4 text-center reveal-right">
             <div class="glass-card p-6 bordergold" style="max-width:400px; margin:0 auto;">
               <h4 class="gold-text mb-4" style="font-family:var(--font-heading); font-weight:800;">WEEKLY DIGEST</h4>
-              <p style="color:var(--text-muted); font-size:0.9rem;" class="mb-0">
+              <p style="color:var(--body-text-gray); font-size:0.9rem;" class="mb-0">
                 Subscribe to our official Telegram channel to receive live tip sheets and matched betting updates instantly.
               </p>
             </div>
@@ -123,7 +122,7 @@
     </section>
 
     <!-- Blog Posts Grid Section -->
-    <section id="blog-grid" class="py-12" style="background: rgba(13, 4, 25, 0.5)">
+    <section id="blog-grid" class="py-12" style="background: rgb(17 17 17);">
       <div class="container py-6">
         <div class="flex flex-wrap -mx-4 gap-y-6">
           <!-- Post 1 -->
@@ -133,14 +132,14 @@
                 <img src="IMG/blog_exchange.png" alt="Mastering Back &amp; Lay Betting" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
                 <span class="blog-tag" style="z-index: 2;">EXCHANGE</span>
               </div>
-              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--text-faint);">
+              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--body-text-dim);">
                 <span><i class="bi bi-calendar3"></i> June 12, 2026</span>
                 <span><i class="bi bi-clock"></i> 5 Min Read</span>
               </div>
               <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-4">
                 Mastering Back &amp; Lay: A Guide for Beginners
               </h4>
-              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+              <p style="color:var(--body-text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
                 Learn how to set up green books, offset risk liability, and take advantage of betting margins on our peer-to-peer exchange platform.
               </p>
               <a href="https://wa.me/919999999999" target="_blank" class="gold-text" style="font-weight:700; text-decoration:none;">Read More <i class="bi bi-arrow-right"></i></a>
@@ -153,14 +152,14 @@
                 <img src="IMG/blog_casino.png" alt="Live Casino Strategies" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
                 <span class="blog-tag" style="z-index: 2;">CASINO</span>
               </div>
-              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--text-faint);">
+              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--body-text-dim);">
                 <span><i class="bi bi-calendar3"></i> June 10, 2026</span>
                 <span><i class="bi bi-clock"></i> 6 Min Read</span>
               </div>
               <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-4">
                 Top 5 Live Casino Strategies to Boost Your Streak
               </h4>
-              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+              <p style="color:var(--body-text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
                 Optimize your bankroll on live Teen Patti and Andar Bahar tables. Avoid common betting pitfalls with our expert host guide.
               </p>
               <a href="https://wa.me/919999999999" target="_blank" class="gold-text" style="font-weight:700; text-decoration:none;">Read More <i class="bi bi-arrow-right"></i></a>
@@ -173,14 +172,14 @@
                 <img src="IMG/blog_payments.png" alt="Fast 2-Minute Payouts" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
                 <span class="blog-tag" style="z-index: 2;">PAYMENTS</span>
               </div>
-              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--text-faint);">
+              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--body-text-dim);">
                 <span><i class="bi bi-calendar3"></i> June 08, 2026</span>
                 <span><i class="bi bi-clock"></i> 4 Min Read</span>
               </div>
               <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-4">
                 How Reddy Book Guarantees 2-Min Payouts
               </h4>
-              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+              <p style="color:var(--body-text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
                 Read about the infrastructure behind our automatic payment routing and how we maintain high withdrawal volume without security issues.
               </p>
               <a href="https://wa.me/919999999999" target="_blank" class="gold-text" style="font-weight:700; text-decoration:none;">Read More <i class="bi bi-arrow-right"></i></a>
@@ -193,14 +192,14 @@
                 <img src="IMG/blog_cricket.png" alt="IPL Betting Preview" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
                 <span class="blog-tag" style="z-index: 2;">CRICKET</span>
               </div>
-              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--text-faint);">
+              <div class="flex justify-between items-center mb-2" style="font-size:0.75rem; color:var(--body-text-dim);">
                 <span><i class="bi bi-calendar3"></i> June 05, 2026</span>
                 <span><i class="bi bi-clock"></i> 8 Min Read</span>
               </div>
               <h4 style="font-family:var(--font-heading); font-weight:800; color:var(--text-white);" class="mb-4">
                 IPL 2026 Betting Preview: Key Teams &amp; Odds
               </h4>
-              <p style="color:var(--text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
+              <p style="color:var(--body-text-dim); font-size:0.9rem; line-height:1.6;" class="mb-4">
                 A complete breakdown of league standings, squad depth, and live back/lay odds values before the championship playoff series.
               </p>
               <a href="https://wa.me/919999999999" target="_blank" class="gold-text" style="font-weight:700; text-decoration:none;">Read More <i class="bi bi-arrow-right"></i></a>
@@ -220,7 +219,7 @@
           <h2 style="font-size:clamp(1.6rem, 4vw, 2.5rem);font-family:var(--font-heading);font-weight:900" class="mb-4">
             KICKSTART YOUR <span class="gold-text">WINNING STREAK!</span>
           </h2>
-          <p class="mb-6 mx-auto" style="color:var(--text-dim);max-width:550px">
+          <p class="mb-6 mx-auto" style="color:var(--body-text-dim);max-width:550px">
             Join today and claim your 100% Welcome Bonus on your very first deposit. Setup takes less than a minute.
           </p>
           <a href="https://wa.me/919999999999" target="_blank"
@@ -234,56 +233,72 @@
   </main>
 
   <!-- Footer -->
-  <footer id="footer">
+  <footer id="footer" style="padding-top: 80px; padding-bottom: 30px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
     <div class="container">
-      <div class="flex flex-wrap -mx-4 gap-y-6 lg:-mx-5 lg:gap-y-12 mb-12">
-        <div class="lg:w-5/12 px-4">
+      <div class="flex flex-wrap -mx-4 gap-y-10 lg:-mx-5 lg:gap-y-12 mb-12">
+        <!-- Col 1 -->
+        <div class="w-full lg:w-4/12 px-4">
           <img src="IMG/Logo.png" alt="Reddy Book"
-            style="height:48px;margin-bottom:18px;filter:drop-shadow(0 0 12px rgba(255,213,74,.35))">
-          <p style="color:var(--text-dim);font-size:.88rem;max-width:380px;line-height:1.7">
-            Reddy Book is the industry-leading Sports Betting and Casino Exchange. Back &amp; lay your bets on top
-            leagues with the absolute best liquidity and instant UPI withdrawal times.
+            style="height:32px;margin-bottom:20px;">
+          <p style="color:var(--body-text-dim);font-size:.88rem;max-width:380px;line-height:1.7;margin-bottom:24px;">
+            Experience premium sports betting, live casino environments, cricket exchange indices, instant deposits, and lightning-fast withdrawals with absolute end-to-end multi-layer structural security parameters.
           </p>
-        </div>
-        <div class="sm:w-1/2 lg:w-1/4 px-4">
-          <div class="footer-title">Payment Partners</div>
-          <div class="payment-grid">
-            <div class="payment-badge"><i class="bi bi-phone-fill"></i> UPI</div>
-            <div class="payment-badge"><i class="bi bi-bank2"></i> NetBanking</div>
-            <div class="payment-badge"><i class="bi bi-currency-bitcoin"></i> Crypto</div>
-            <div class="payment-badge"><i class="bi bi-credit-card-2-front-fill"></i> Cards</div>
+          <div class="flex gap-3">
+            <a href="#" class="footer-social-box"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-telegram"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-youtube"></i></a>
           </div>
         </div>
-        <div class="sm:w-1/2 lg:w-1/3 px-4">
-          <div class="footer-title">Customer Support</div>
-          <p style="color:var(--text-dim);font-size:.88rem;line-height:1.7" class="mb-2">
-            Get instant support 24/7/365. Our dedicated customer service agents are ready to assist you.
-          </p>
-          <a href="https://wa.me/919999999999" target="_blank"
-            style="text-decoration:none; color:var(--gold); font-weight:700;">
-            <i class="bi bi-whatsapp"></i> Live Chat Support
-          </a>
-          <br>
-          <span style="color:var(--text-faint); font-size:0.8rem;">Email: support@reddybook.club</span>
+        <!-- Col 2 -->
+        <div class="w-full sm:w-1/3 lg:w-2/12 px-4">
+          <div class="footer-title-modern">QUICK LINKS</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-3">
+            <li><a href="#" class="footer-link-modern">Home</a></li>
+            <li><a href="#about" class="footer-link-modern">About Us</a></li>
+            <li><a href="#services" class="footer-link-modern">Services</a></li>
+            <li><a href="#games" class="footer-link-modern">Games</a></li>
+            <li><a href="#contact" class="footer-link-modern">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div class="w-full sm:w-1/3 lg:w-3/12 px-4">
+          <div class="footer-title-modern">POLICIES</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-3">
+            <li><a href="#" class="footer-link-modern">Terms &amp; Conditions</a></li>
+            <li><a href="#" class="footer-link-modern">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link-modern">Cookie Policy</a></li>
+            <li><a href="#" class="footer-link-modern">Responsible Gaming</a></li>
+          </ul>
+        </div>
+        <!-- Col 4 -->
+        <div class="w-full sm:w-1/3 lg:w-3/12 px-4">
+          <div class="footer-title-modern">CONTACT US</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-4">
+            <li class="footer-contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>info@reddybook.com</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>+91 98765 43210</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Chennai, Tamil Nadu</span>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="pt-6 border-t border-gray-700/30 border-opacity-25" style="font-size:.78rem;color:var(--text-dim)">
-        <p class="mb-2">⚖️ <strong>Responsible Gaming:</strong> We are committed to responsible gaming. Players must be
-          18+ to register. Play within your limits.</p>
-        <div class="flex flex-col flex-sm-row items-center justify-between gap-3 pt-2">
-          <p class="mb-0">© 2026 Reddy Book Exchange. All rights reserved. | Developed by <span class="gold-text">Murali Theme</span></p>
-          <div class="flex gap-4">
-            <a href="#" class="footer-link" style="padding:0">Privacy Policy</a>
-            <a href="#" class="footer-link" style="padding:0">Terms &amp; Conditions</a>
-            <a href="#" class="footer-link" style="padding:0">Responsible Play</a>
-          </div>
-        </div>
+      <div class="pt-8 border-t border-gray-800 text-center"
+        style="font-size:.85rem;color:var(--body-text-dim);">
+        <p class="mb-0">© 2026 Reddy Book. All Rights Reserved. Built for high performance gameplay structures.</p>
       </div>
     </div>
   </footer>
 
-  
   <!-- Lenis Smooth Scroll -->
   <script src="https://unpkg.com/lenis@1.1.15/dist/lenis.min.js"></script>
   <script>
@@ -294,9 +309,22 @@
       autoRaf: true
     });
 
-    // Navbar scroll background change
+        // Navbar scroll sticky + animation on scroll start
     const nav = document.getElementById("mainNavbar");
-    window.addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 60), { passive: !0 });
+    let wasScrolled = false;
+    function onNavScroll() {
+      const isScrolled = window.scrollY > 60;
+      if (isScrolled && !wasScrolled) {
+        nav.classList.remove("scrolled");
+        void nav.offsetWidth;
+        nav.classList.add("scrolled");
+        wasScrolled = true;
+      } else if (!isScrolled && wasScrolled) {
+        nav.classList.remove("scrolled");
+        wasScrolled = false;
+      }
+    }
+    window.addEventListener("scroll", onNavScroll, { passive: true });
 
     // Scroll reveal observer
     const revObs = new IntersectionObserver(e => {
@@ -306,16 +334,6 @@
     }, { threshold: .1, rootMargin: "0px 0px -40px 0px" });
     document.querySelectorAll(".reveal-up,.reveal-left,.reveal-right").forEach(e => revObs.observe(e));
 
-    // Hero particles generator
-    (function () {
-      const e = document.getElementById("heroParticles");
-      if (e) for (let t = 0; t < 20; t++) {
-        const t = document.createElement("div");
-        t.className = "particle";
-        const n = 4 * Math.random() + 2;
-        t.style.cssText = "width:" + n + "px;height:" + n + "px;left:" + 100 * Math.random() + "%;animation-duration:" + (14 * Math.random() + 10) + "s;animation-delay:-" + 10 * Math.random() + "s;opacity:" + (.5 * Math.random() + .25) + ";", e.appendChild(t)
-      }
-    })();
   </script>
 
   <!-- Custom Vanilla JS Components -->

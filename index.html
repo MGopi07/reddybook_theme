@@ -7,23 +7,23 @@
   <meta name="description"
     content="Reddy Book — The ultimate Sports Betting & Casino Exchange. Get best live odds on Cricket, Soccer, and Tennis. Instant secure deposits and rapid withdrawals.">
   <title>Reddy Book — Premium Sports Betting & Casino Exchange</title>
-    <script src="JS/tailwind.js"></script>
+  <script src="JS/tailwind.js"></script>
 
   <style type="text/tailwindcss">
     @theme {
-      --color-gold: var(--gold);
-      --color-gold-light: var(--gold-light);
-      --color-gold-mid: var(--gold-mid);
-      --color-gold-dark: var(--gold-dark);
-      --color-gold-deep: var(--gold-deep);
-      --color-bg-dark: var(--bg-dark);
-      --color-bg-primary: var(--bg-primary);
-      --color-bg-secondary: var(--bg-secondary);
-      --color-card-bg: var(--card-bg);
-      --color-card-bg-2: var(--card-bg-2);
-      --color-muted: var(--text-muted);
-      --color-dim: var(--text-dim);
-      --color-faint: var(--text-faint);
+      --color-gold: var(--gold-primary);
+      --color-gold-light: var(--gold-bright);
+      --color-gold-mid: var(--gold-primary);
+      --color-gold-dark: var(--gold-primary);
+      --color-gold-deep: var(--gold-primary);
+      --color-bg-dark: var(--bg-layer-a);
+      --color-bg-primary: var(--bg-layer-b);
+      --color-bg-secondary: var(--bg-layer-c);
+      --color-card-bg: var(--bg-card-dark);
+      --color-card-bg-2: var(--bg-card-dark);
+      --color-muted: var(--body-text-gray);
+      --color-dim: var(--body-text-dim);
+      --color-faint: var(--body-text-dim);
 
       --font-heading: var(--font-heading);
       --font-body: var(--font-body);
@@ -95,7 +95,6 @@
   <main>
     <!-- Hero Section with Carousel Slider -->
     <section id="hero">
-      <div class="particles-container" id="heroParticles" aria-hidden="true" style="z-index: 9 !important;"></div>
       <div id="heroCarousel" class="swiper hero-carousel-wrapper">
         <!-- Indicators/Dots -->
         <div class="swiper-pagination carousel-dots"></div>
@@ -108,7 +107,7 @@
             </div>
             <div class="container position-relative" style="z-index:10">
               <div class="flex flex-wrap -mx-4 gap-y-6 items-center">
-                <div class="w-full lg:w-7/12 px-4 text-center lg:text-left">
+                <div class="w-full lg:w-1/2 px-4 text-center lg:text-left">
                   <div class="hero-badge"><span class="dot"></span> 🔥 INSTANT ID SETUP · 24/7 PAYOUTS</div>
                   <h1 class="hero-title text-white mb-2">
                     <span class="glitchTitle" style="cursor:pointer">SPORTSBOOK</span><br>BETTING
@@ -121,33 +120,29 @@
                     Join the premier sportsbook with the highest market rates. Experience the rush of live in-play
                     betting with 100% secure deposits and rapid withdrawals.
                   </p>
-                  <div
-                    class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start mb-6">
-                    <a href="#cta-section"
-                      class="btn btn-gold inline-flex items-center justify-center gap-2">
-                      <i class="bi bi-person-plus-fill"></i> Sign Up 
+                  <div class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start mb-6">
+                    <a href="#cta-section" class="btn btn-gold inline-flex items-center justify-center gap-2">
+                      <i class="bi bi-person-plus-fill"></i> Sign Up
                     </a>
-                    <a href="#live-markets"
-                      class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
+                    <a href="#live-markets" class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
                       <i class="bi bi-graph-up"></i> Contact Us
                     </a>
                   </div>
-                  <div
-                    class="supported-by-row flex items-center justify-center lg:justify-start gap-2 mb-6">
+                  <div class="supported-by-row flex items-center justify-center lg:justify-start gap-2 mb-6">
                     <span class="uppercase text-faint"
                       style="font-size:.65rem;font-weight:700;letter-spacing:2px">Powered By:</span>
-                    <span class="uppercase text-white border-l border-white/50 pl-2"
-                      style="border-width:2px!important;font-family:var(--font-heading);font-size:.8rem;font-weight:900;letter-spacing:1px;filter:drop-shadow(0 0 8px var(--glow-gold))">
+                    <span class="uppercase text-white pl-2"
+                      style="font-family:var(--font-heading);font-size:.8rem;font-weight:900;letter-spacing:1px;filter:drop-shadow(0 0 8px var(--gold-glow))">
                       BETFAIR INTEGRATION
                     </span>
                   </div>
                 </div>
-                <div class="w-full lg:w-5/12 px-4 text-center">
+                <div class="w-full lg:w-1/2 px-4 text-center">
                   <div class="hero-visual-wrap">
                     <div class="hero-img-card">
-                     
+                      <img src="IMG/banner/Home-img.png" alt="Sportsbook Betting" class="hero-banner-img">
                       <!-- Floating badge top-left -->
-                  
+
                       <!-- Corner glow -->
                       <div class="hero-img-glow"></div>
                     </div>
@@ -164,7 +159,7 @@
             </div>
             <div class="container position-relative" style="z-index:10">
               <div class="flex flex-wrap -mx-4 gap-y-6 items-center">
-                <div class="w-full lg:w-7/12 px-4 text-center lg:text-left">
+                <div class="w-full lg:w-1/2 px-4 text-center lg:text-left">
                   <div class="hero-badge"><span class="dot"></span> 🏆 P2P EXCHANGE · LIVE MATCH ODDS</div>
                   <h1 class="hero-title text-white mb-2">
                     <span class="glitchTitle" style="cursor:pointer">ALL SPORTS</span><br>EXCHANGE
@@ -177,35 +172,31 @@
                     Trade your opinions on thousands of global sports events. Back for or Lay against outcomes in
                     real-time on our state-of-the-art peer-to-peer exchange.
                   </p>
-                  <div
-                    class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start mb-6">
-                    <a href="#cta-section"
-                      class="btn btn-gold inline-flex items-center justify-center gap-2">
+                  <div class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start mb-6">
+                    <a href="#cta-section" class="btn btn-gold inline-flex items-center justify-center gap-2">
                       <i class="bi bi-person-plus-fill"></i> Book Now
                     </a>
-                    <a href="#live-markets"
-                      class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
-                      <i class="bi bi-cpu-fill"></i>  Simulator
+                    <a href="#live-markets" class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
+                      <i class="bi bi-cpu-fill"></i> Simulator
                     </a>
                   </div>
-                  <div
-                    class="supported-by-row flex items-center justify-center lg:justify-start gap-2 mb-6">
+                  <div class="supported-by-row flex items-center justify-center lg:justify-start gap-2 mb-6">
                     <span class="uppercase text-faint"
                       style="font-size:.65rem;font-weight:700;letter-spacing:2px">Markets:</span>
-                    <span class="uppercase text-white border-l border-white/50 pl-2"
-                      style="border-width:2px!important;font-family:var(--font-heading);font-size:.8rem;font-weight:900;letter-spacing:1px;filter:drop-shadow(0 0 8px var(--glow-gold))">
+                    <span class="uppercase text-white pl-2"
+                      style="font-family:var(--font-heading);font-size:.8rem;font-weight:900;letter-spacing:1px;filter:drop-shadow(0 0 8px var(--gold-glow))">
                       CRICKET · TENNIS · SOCCER · CASINO
                     </span>
                   </div>
                 </div>
-                <div class="w-full lg:w-5/12 px-4 text-center">
+                <div class="w-full lg:w-1/2 px-4 text-center">
                   <div class="hero-visual-wrap">
                     <div class="hero-img-card">
-                      
+                      <img src="IMG/banner/about-intro-img.png" alt="All Sports Exchange" class="hero-banner-img">
                       <!-- Floating badge top-left -->
-                     
+
                       <!-- Floating badge bottom-right -->
-                   
+
                       <!-- Corner glow -->
                       <div class="hero-img-glow"></div>
                     </div>
@@ -222,7 +213,7 @@
             </div>
             <div class="container position-relative" style="z-index:10">
               <div class="flex flex-wrap -mx-4 gap-y-6 items-center">
-                <div class="w-full lg:w-7/12 px-4 text-center lg:text-left">
+                <div class="w-full lg:w-1/2 px-4 text-center lg:text-left">
                   <div class="hero-badge"><span class="dot"></span> 🎁 EXCLUSIVE OFFERS · 100% BONUS</div>
                   <h1 class="hero-title text-white mb-2">
                     <span class="glitchTitle" style="cursor:pointer">PLAY &amp; WIN</span><br>BONUS
@@ -235,33 +226,29 @@
                     Get more power for your play. Secure your 100% welcome bonus up to ₹20,000, 10% daily cashback on
                     live dealer casinos, and exciting referral rewards.
                   </p>
-                  <div
-                    class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start mb-6">
-                    <a href="#cta-section"
-                      class="btn btn-gold inline-flex items-center justify-center gap-2">
+                  <div class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start mb-6">
+                    <a href="#cta-section" class="btn btn-gold inline-flex items-center justify-center gap-2">
                       <i class="bi bi-gift-fill"></i> Claim Bonus
                     </a>
-                    <a href="#promotions"
-                      class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
+                    <a href="#promotions" class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
                       <i class="bi bi-tag-fill"></i> Promotions
                     </a>
                   </div>
-                  <div
-                    class="supported-by-row flex items-center justify-center lg:justify-start gap-2 mb-6">
-                    <span class="uppercase text-faint"
-                      style="font-size:.65rem;font-weight:700;letter-spacing:2px">Offer Status:</span>
-                    <span class="uppercase text-white border-l border-white/50 pl-2"
-                      style="border-width:2px!important;font-family:var(--font-heading);font-size:.8rem;font-weight:900;letter-spacing:1px;filter:drop-shadow(0 0 8px var(--glow-gold))">
+                  <div class="supported-by-row flex items-center justify-center lg:justify-start gap-2 mb-6">
+                    <span class="uppercase text-faint" style="font-size:.65rem;font-weight:700;letter-spacing:2px">Offer
+                      Status:</span>
+                    <span class="uppercase text-white pl-2"
+                      style="font-family:var(--font-heading);font-size:.8rem;font-weight:900;letter-spacing:1px;filter:drop-shadow(0 0 8px var(--gold-glow))">
                       ACTIVE TODAY · 18+ RESPONSIBLE PLAY
                     </span>
                   </div>
                 </div>
-                <div class="w-full lg:w-5/12 px-4 text-center">
+                <div class="w-full lg:w-1/2 px-4 text-center">
                   <div class="hero-visual-wrap">
                     <div class="hero-img-card">
-                      
+                      <img src="IMG/banner/bonus.png" alt="Play & Win Bonus" class="hero-banner-img">
                       <!-- Floating badge top-left -->
-                   
+
                       <!-- Corner glow -->
                       <div class="hero-img-glow"></div>
                     </div>
@@ -273,7 +260,7 @@
         </div>
 
         <!-- Controls -->
-        
+
       </div>
     </section>
 
@@ -325,6 +312,7 @@
       </div>
     </section>
 
+
     <!-- Why Choose Us Section (Moved up) -->
     <section id="about">
       <div class="glow-orb glow-purple" style="width:600px;height:600px;top:50%;left:-180px;transform:translateY(-50%)"
@@ -333,8 +321,9 @@
         <div class="flex flex-wrap -mx-5 gap-y-12 items-center">
           <div class="lg:w-1/2 px-4 reveal-left">
             <div class="about-img-wrap">
-              <img src="IMG/poker-cards.png" alt="Why Choose Reddy Book Exchange"
-                class="w-full about-img position-relative">
+              <img src="IMG/banner/why_choose_us.png" alt="Why Choose Reddy Book Exchange"
+                class="w-full about-img position-relative"
+                style="border-radius: 16px; box-shadow: 0 15px 40px rgba(0,0,0,0.4); border: 1px solid rgba(255, 213, 74, 0.15);">
               <div class="about-prize-badge">100% <small>Secure Payments</small></div>
             </div>
           </div>
@@ -342,7 +331,7 @@
             <span class="section-tag">⚡ Core Features</span>
             <h2 class="mb-6" style="font-size:clamp(1.8rem,4vw,2.8rem)">WHY CHOOSE <span class="gold-text">US</span>?
             </h2>
-            <p style="color:var(--text-muted);line-height:1.75;margin-bottom:28px">
+            <p style="color:var(--body-text-gray);line-height:1.75;margin-bottom:28px">
               Reddy Book Exchange offers the fastest, most reliable peer-to-peer betting platform in the market.
               Experience gaming with premium odds, extensive coverage, and industry-best transaction speeds.
             </p>
@@ -379,98 +368,276 @@
         </div>
       </div>
     </section>
-
-    <!-- Social Proof Stats Section (Moved up) -->
-    <section id="social-stats">
-      <div class="stats-bg-glow" aria-hidden="true"></div>
-      <div class="container position-relative" style="z-index: 2">
-        <div class="text-center mb-12 reveal-up">
-          <span class="section-tag">📈 Live Activity</span>
-          <h2 class="mb-4 uppercase">Trusted By <span class="gold-text">Thousands of Players</span></h2>
-          <p style="color:var(--text-muted);max-width:600px;margin:0 auto">
-            Check out our real-time active player metrics, massive daily jackpots, and ultra-fast withdrawal processing
-            times.
+    <section id="promotions" class="bg-purple py-12">
+      <div class="glow-orb glow-gold" style="width:400px;height:400px;top:0;right:0" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index:5">
+        <div class="text-center mb-6 reveal-up revealed">
+          <span class="section-tag">🎁 Promotional Offers</span>
+          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">KICKSTART YOUR <span class="gold-text">WINNING
+              STREAK</span>!</h2>
+          <p style="color:var(--body-text-gray);max-width:700px;margin:0 auto;line-height:1.75">
+            Join today and claim your 100% Welcome Bonus on your first deposit. Enjoy cashbacks, loyalty boosts, and
+            exclusive rewards.
           </p>
         </div>
-        <!-- Premium Social Proof Stats Grid -->
-        <div class="premium-stats-grid">
-          <div class="flex flex-wrap -mx-4 gap-y-6 justify-center">
-            <!-- Card 1: Active Players -->
-            <div class="lg:w-1/3 md:w-1/2 w-full px-4">
-              <div class="premium-stat-card card-players reveal-up" style="transition-delay:0.1s">
-                <div class="card-glow"></div>
-                <div class="stat-card-header">
-                  <div class="stat-badge-live">
-                    <span class="live-pulse"></span> LIVE NOW
-                  </div>
-                  <div class="stat-icon-wrap"><i class="bi bi-people-fill text-gold"></i></div>
-                </div>
-                <div class="stat-card-body">
-                  <h3 class="stat-number-val gold-shimmer" data-count="12450">12,450+</h3>
-                  <p class="stat-card-title">Active Players Online</p>
-                  <div class="stat-card-extra">
-                    <div class="avatar-stack">
-                      <span class="avatar-circle" style="background:#5c1d7e">A</span>
-                      <span class="avatar-circle" style="background:#9c27b0">K</span>
-                      <span class="avatar-circle" style="background:#3f51b5">S</span>
-                      <span class="avatar-circle" style="background:#ff9800">+12k</span>
-                    </div>
-                    <span class="extra-text">Matching bets in real-time</span>
-                  </div>
-                </div>
-              </div>
+        <div class="flex flex-wrap -mx-4 gap-y-6">
+          <!-- Card 1 -->
+          <div class="md:w-1/3 px-4 reveal-up revealed" style="transition-delay:0.1s">
+            <div class="offer-card">
+              <span class="offer-badge">First Deposit Offer</span>
+              <h4 class="offer-title">100% Welcome Bonus</h4>
+              <p class="offer-desc">Claim double your value up to ₹20,000 instantly. Valid on all sports markets and
+                exchange options.</p>
+              <a href="#cta-section" class="btn btn-gold offer-btn">Claim Your Bonus</a>
             </div>
-
-            <!-- Card 2: Biggest Win -->
-            <div class="lg:w-1/3 md:w-1/2 w-full px-4">
-              <div class="premium-stat-card card-win reveal-up" style="transition-delay:0.2s">
-                <div class="card-glow"></div>
-                <div class="stat-card-header">
-                  <div class="stat-badge-win">
-                    <i class="bi bi-trophy-fill"></i> JACKPOT
-                  </div>
-                  <div class="stat-icon-wrap"><i class="bi bi-currency-rupee text-gold"></i></div>
-                </div>
-                <div class="stat-card-body">
-                  <h3 class="stat-number-val gold-shimmer">₹4,50,000</h3>
-                  <p class="stat-card-title">Today's Biggest Win</p>
-                  <div class="stat-card-extra">
-                    <span class="extra-text-highlight text-gold"><i class="bi bi-check-circle-fill"></i> Payout
-                      Cleared</span>
-                    <span class="extra-text">on Cricket Exchange</span>
-                  </div>
-                </div>
-              </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="md:w-1/3 px-4 reveal-up revealed" style="transition-delay:0.2s">
+            <div class="offer-card">
+              <span class="offer-badge">Casino Promo</span>
+              <h4 class="offer-title">10% Daily Cashback</h4>
+              <p class="offer-desc">Get up to 10% cashback settled daily on your live casino dealer games, roulette
+                slots, and virtual tables.</p>
+              <a href="#cta-section" class="btn btn-gold offer-btn">Play Casino</a>
             </div>
-
-            <!-- Card 3: Instant Withdrawals -->
-            <div class="lg:w-1/3 md:w-1/2 w-full px-4">
-              <div class="premium-stat-card card-withdraw reveal-up" style="transition-delay:0.3s">
-                <div class="card-glow"></div>
-                <div class="stat-card-header">
-                  <div class="stat-badge-speed">
-                    <i class="bi bi-lightning-fill"></i> INSTANT
-                  </div>
-                  <div class="stat-icon-wrap"><i class="bi bi-clock-history text-gold"></i></div>
-                </div>
-                <div class="stat-card-body">
-                  <h3 class="stat-number-val gold-shimmer">2-Min</h3>
-                  <p class="stat-card-title">Instant Withdrawals</p>
-                  <div class="stat-card-extra">
-                    <div class="progress-bar-wrap">
-                      <div class="progress-bar-fill"></div>
-                    </div>
-                    <span class="extra-text">Auto-processed 24/7/365</span>
-                  </div>
-                </div>
-              </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="md:w-1/3 px-4 reveal-up revealed" style="transition-delay:0.3s">
+            <div class="offer-card">
+              <span class="offer-badge">Social Booster</span>
+              <h4 class="offer-title">Referral Free Bet</h4>
+              <p class="offer-desc">Refer your gaming friends to Reddy Book and claim a free bet of ₹1,000 on their
+                first deposit setup.</p>
+              <a href="#cta-section" class="btn btn-gold offer-btn">Refer a Friend</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <hr class="gold-divider" style="max-width:700px">
+    <section id="leagues">
+      <div class="glow-orb glow-purple" style="width:500px;height:500px;bottom:0;right:-100px" aria-hidden="true"></div>
+
+      <div class="container position-relative" style="z-index:5">
+
+        <!-- Header -->
+        <div class="text-center mb-12 reveal-up revealed">
+          <span class="section-tag">Leaderboards &amp; Statistics</span>
+          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">3 LEAGUES <span
+              class="gold-text">REEDYBOOK</span><br class="hidden sm:block"> GAMES CHALLENGE</h2>
+          <p style="color:var(--body-text-gray); max-width:650px; margin:0 auto;">Rankings are calculated based on your
+            activity on the ReedyBook platform. Compete in your league for monthly prizes.</p>
+        </div>
+
+        <!-- League Cards -->
+        <div class="flex flex-wrap -mx-4 gap-y-6 mb-12">
+
+          <!-- League I -->
+          <div class="lg:w-1/3 px-4 reveal-up revealed" style="transition-delay:0.1s">
+            <div class="league-card h-full flex flex-col">
+              <div class="league-head pink-head flex items-center gap-3">
+                <span class="league-icon-wrap"><i class="bi bi-trophy-fill"></i></span>
+                <div>
+                  <div class="league-title">League I Ranking</div>
+                  <div class="league-prize-subtitle">Prize Pool: ₹2,00,000</div>
+                </div>
+              </div>
+              <div class="league-subhead uppercase">Pokerstars · PokerMatch</div>
+              <div class="table-responsive flex-grow">
+                <table class="league-table">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Username</th>
+                      <th>Points</th>
+                      <th>Prize</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="rank-badge rank-1">1</span></td>
+                      <td>Player_01</td>
+                      <td>1,400</td>
+                      <td>₹10,000</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-2">2</span></td>
+                      <td>Player_02</td>
+                      <td>1,200</td>
+                      <td>₹7,500</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-3">3</span></td>
+                      <td>Player_03</td>
+                      <td>1,050</td>
+                      <td>₹5,000</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-other">4</span></td>
+                      <td>Player_04</td>
+                      <td>900</td>
+                      <td>₹3,000</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-other">5</span></td>
+                      <td>Player_05</td>
+                      <td>780</td>
+                      <td>₹1,500</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="league-foot">
+                <div class="league-status-info text-left">
+                  <strong>Participating Statuses:</strong>
+                  <span>Known, Outstanding, Expert, Guru, Elite, Legend.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- League II -->
+          <div class="lg:w-1/3 px-4 reveal-up revealed" style="transition-delay:0.2s">
+            <div class="league-card h-full flex flex-col">
+              <div class="league-head purple-head flex items-center gap-3">
+                <span class="league-icon-wrap"><i class="bi bi-trophy-fill"></i></span>
+                <div>
+                  <div class="league-title">League II Ranking</div>
+                  <div class="league-prize-subtitle">Prize Pool: ₹1,00,000</div>
+                </div>
+              </div>
+              <div class="league-subhead uppercase">PokerStars · Unibet · 888poker</div>
+              <div class="table-responsive flex-grow">
+                <table class="league-table">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Username</th>
+                      <th>Points</th>
+                      <th>Prize</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="rank-badge rank-1">1</span></td>
+                      <td>Creator_01</td>
+                      <td>1,340</td>
+                      <td>₹5,000</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-2">2</span></td>
+                      <td>Creator_02</td>
+                      <td>1,180</td>
+                      <td>₹3,500</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-3">3</span></td>
+                      <td>Creator_03</td>
+                      <td>1,020</td>
+                      <td>₹2,500</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-other">4</span></td>
+                      <td>Creator_04</td>
+                      <td>860</td>
+                      <td>₹1,500</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-other">5</span></td>
+                      <td>Creator_05</td>
+                      <td>740</td>
+                      <td>₹750</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="league-foot">
+                <div class="league-status-info text-left">
+                  <strong>Participating Statuses:</strong>
+                  <span>Lover, Respected.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- League III -->
+          <div class="lg:w-1/3 px-4 reveal-up revealed" style="transition-delay:0.3s">
+            <div class="league-card h-full flex flex-col">
+              <div class="league-head blue-head flex items-center gap-3">
+                <span class="league-icon-wrap"><i class="bi bi-trophy-fill"></i></span>
+                <div>
+                  <div class="league-title">League III Ranking</div>
+                  <div class="league-prize-subtitle">Prize Pool: ₹50,000</div>
+                </div>
+              </div>
+              <div class="league-subhead uppercase">Novibet · Unzipped</div>
+              <div class="table-responsive flex-grow">
+                <table class="league-table">
+                  <thead>
+                    <tr>
+                      <th>#</th>
+                      <th>Username</th>
+                      <th>Points</th>
+                      <th>Prize</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="rank-badge rank-1">1</span></td>
+                      <td>Blogger_01</td>
+                      <td>1,100</td>
+                      <td>₹2,000</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-2">2</span></td>
+                      <td>Blogger_02</td>
+                      <td>980</td>
+                      <td>₹1,500</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-3">3</span></td>
+                      <td>Blogger_03</td>
+                      <td>850</td>
+                      <td>₹1,000</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-other">4</span></td>
+                      <td>Blogger_04</td>
+                      <td>720</td>
+                      <td>₹750</td>
+                    </tr>
+                    <tr>
+                      <td><span class="rank-badge rank-other">5</span></td>
+                      <td>Blogger_05</td>
+                      <td>640</td>
+                      <td>₹500</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="league-foot">
+                <div class="league-status-info text-left">
+                  <strong>Participating Statuses:</strong>
+                  <span>Novice, Enthusiastic.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Note -->
+        <p class="text-center mt-6 mb-12 reveal-up revealed"
+          style="font-size:0.85rem; color:var(--body-text-dim); max-width:650px; margin-left:auto; margin-right:auto;">
+          Rankings update daily. Prizes are distributed monthly. <strong style="color:var(--gold-primary)">A higher
+            ranking in
+            any month guarantees a prize.</strong>
+        </p>
+
+
+
+      </div>
+    </section>
 
     <!-- Live Betting Exchange Section -->
     <section id="live-markets" class="py-12 bg-purple position-relative">
@@ -478,7 +645,7 @@
         <div class="text-center mb-12 reveal-up">
           <span class="section-tag">Interactive Guide</span>
           <h2 class="mb-4">LIVE BETTING <span class="gold-text">EXCHANGE SIMULATOR</span></h2>
-          <p style="color:var(--text-muted);max-width:600px;margin:0 auto">
+          <p style="color:var(--body-text-gray);max-width:600px;margin:0 auto">
             Experience the real Betfair-style peer-to-peer exchange flow. Click below to see how easy it is to place
             your back and lay bets!
           </p>
@@ -571,7 +738,6 @@
                       </div>
                     </div>
                   </div>
-
 
                 </div>
 
@@ -788,7 +954,7 @@
           <span class="section-tag">📱 Quick Stepper</span>
           <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">SIMPLE <span class="gold-text">3-STEP GUIDE</span>
           </h2>
-          <p style="color:var(--text-muted);max-width:550px;margin:0 auto">
+          <p style="color:var(--body-text-gray);max-width:550px;margin:0 auto">
             Start playing on Reddy Book Exchange in under 60 seconds with our simplified process.
           </p>
         </div>
@@ -861,50 +1027,53 @@
 
     <hr class="gold-divider" style="max-width:700px">
 
+    <!-- Social Proof, Live Stats & Recent Winners Section -->
 
+    <!-- ═══════════════════════════════════════════════════════════
+     SECTION 9 — STATISTICS (LEAGUES + WINNERS SELECTOR)
+     ═══════════════════════════════════════════════════════════ -->
+    <section class="py-12 overflow-hidden" style="background: rgb(17 17 17);">
+      <div class="glow-orb glow-gold" style="width:400px;height:400px;top:10%;left:-100px; opacity: 0.1;" aria-hidden="true"></div>
 
-    <!-- Promotional Offers Section -->
-    <section id="promotions" class="bg-purple py-12">
-      <div class="glow-orb glow-gold" style="width:400px;height:400px;top:0;right:0" aria-hidden="true"></div>
-      <div class="container position-relative" style="z-index:5">
-        <div class="text-center mb-6 reveal-up">
-          <span class="section-tag">🎁 Promotional Offers</span>
-          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">KICKSTART YOUR <span class="gold-text">WINNING
-              STREAK</span>!</h2>
-          <p style="color:var(--text-muted);max-width:700px;margin:0 auto;line-height:1.75">
-            Join today and claim your 100% Welcome Bonus on your first deposit. Enjoy cashbacks, loyalty boosts, and
-            exclusive rewards.
-          </p>
-        </div>
-        <div class="flex flex-wrap -mx-4 gap-y-6">
-          <!-- Card 1 -->
-          <div class="md:w-1/3 px-4 reveal-up" style="transition-delay:0.1s">
-            <div class="offer-card">
-              <span class="offer-badge">First Deposit Offer</span>
-              <h4 class="offer-title">100% Welcome Bonus</h4>
-              <p class="offer-desc">Claim double your value up to ₹20,000 instantly. Valid on all sports markets and
-                exchange options.</p>
-              <a href="#cta-section" class="btn btn-gold offer-btn">Claim Your Bonus</a>
+      <div class="container py-6 position-relative" style="z-index:5">
+        <!-- INTEGRATED WINNERS SECTION DATA -->
+        <div id="winners" class="flex flex-wrap -mx-4 gap-y-12 items-center">
+          <!-- Visual -->
+          <div class="lg:w-1/2 px-4 text-center reveal-left">
+            <div class="position-relative inline-block" style="padding: 20px;">
+              <div class="glow-orb glow-gold" style="top:50%;left:50%;transform:translate(-50%,-50%);position:absolute; width: 120%; height: 120%; opacity: 0.25; filter: blur(60px); pointer-events: none;" aria-hidden="true"></div>
+              <div style="position:relative; z-index:2; border-radius: 30px; padding: 2px; background: linear-gradient(135deg, rgba(255,183,0,0.4) 0%, rgba(255,183,0,0) 100%); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
+                <img src="IMG/trophies_dark.png" alt="Golden winner trophy statue" class="w-full rounded-5" style="border-radius: 28px; background: var(--bg-layer-a);" />
+              </div>
             </div>
           </div>
-          <!-- Card 2 -->
-          <div class="md:w-1/3 px-4 reveal-up" style="transition-delay:0.2s">
-            <div class="offer-card">
-              <span class="offer-badge">Casino Promo</span>
-              <h4 class="offer-title">10% Daily Cashback</h4>
-              <p class="offer-desc">Get up to 10% cashback settled daily on your live casino dealer games, roulette
-                slots, and virtual tables.</p>
-              <a href="#cta-section" class="btn btn-gold offer-btn">Play Casino</a>
+
+          <!-- Content -->
+          <div class="lg:w-1/2 px-4 reveal-right">
+            <span class="section-tag mb-3">Judging Criteria</span>
+            <h2 class="mb-6" style="font-size:clamp(2rem, 4.5vw, 3.2rem); font-family: var(--font-heading); font-weight: 900; line-height: 1.1;">
+              HOW ARE <span class="gold-text">WINNERS</span><br />DETERMINED?
+            </h2>
+            <p class="mb-8" style="color:var(--body-text-dim); line-height:1.8; font-size: 1.05rem;">
+              Winners are selected through a rigorous process combining editorial review, audience engagement metrics,
+              and platform activity scores.
+            </p>
+
+            <!-- Rules -->
+            <div class="rule-card">
+              <span class="rule-icon"><i class="bi bi-bullseye"></i></span>
+              <div><strong>Nominations</strong><span>Points are distributed based on editorial ranking. First place gets
+                  the highest prize, scaling down for subsequent positions.</span></div>
             </div>
-          </div>
-          <!-- Card 3 -->
-          <div class="md:w-1/3 px-4 reveal-up" style="transition-delay:0.3s">
-            <div class="offer-card">
-              <span class="offer-badge">Social Booster</span>
-              <h4 class="offer-title">Referral Free Bet</h4>
-              <p class="offer-desc">Refer your gaming friends to Reddy Book and claim a free bet of ₹1,000 on their
-                first deposit setup.</p>
-              <a href="#cta-section" class="btn btn-gold offer-btn">Refer a Friend</a>
+            <div class="rule-card">
+              <span class="rule-icon"><i class="bi bi-bar-chart-line-fill"></i></span>
+              <div><strong>Leagues</strong><span>Rankings by monthly activity — posts, reader engagement, views,
+                  comments, and overall quality.</span></div>
+            </div>
+            <div class="rule-card">
+              <span class="rule-icon"><i class="bi bi-patch-check-fill"></i></span>
+              <div><strong>Eligibility</strong><span>All content must be original, published during the competition
+                  period, and adhere to community guidelines.</span></div>
             </div>
           </div>
         </div>
@@ -913,322 +1082,17 @@
 
     <hr class="gold-divider" style="max-width:700px">
 
-    <!-- Next-Gen Mobile Experience Section -->
-    <section id="mobile-experience"
-      style="padding: 100px 0; background: var(--bg-dark); position: relative; overflow: hidden;">
-      <div class="container">
-        <div class="flex flex-wrap -mx-5 gap-y-12 items-center">
-          <div class="lg:w-1/2 px-4 order-lg-2 reveal-right">
-            <img src="./IMG/mobile.png" alt="" srcset="" class="w-full">
-          </div>
-          <div class="lg:w-1/2 px-4 order-lg-1 text-center lg:text-left reveal-left">
-            <span class="section-tag">📱 Responsive UI/UX</span>
-            <h2 class="mb-6">NEXT-GEN <span class="gold-text">MOBILE EXPERIENCE</span></h2>
-            <p style="color:var(--text-muted);line-height:1.75;margin-bottom:28px">
-              Our mobile exchange web-app is crafted for speed and elegance. Enjoy distraction-free gaming and
-              late-night betting with fluid navigation.
-            </p>
-            <ul class="list-unstyled mb-6 inline-block text-left" style="color:var(--text-muted);line-height:2">
-              <li><i class="bi bi-check-circle-fill text-gold mr-2"></i> <strong>Sleek, Dark-Themed Interface:</strong>
-                Visually stunning environment designed for late-night gaming.</li>
-              <li><i class="bi bi-check-circle-fill text-gold mr-2"></i> <strong>Lightning-Fast Performance:</strong>
-                Built with cutting-edge tech for zero lag and rapid bet placement.</li>
-              <li><i class="bi bi-check-circle-fill text-gold mr-2"></i> <strong>Play Anywhere:</strong> Fully optimized
-                for all smartphone devices—no downloads required.</li>
-            </ul>
-            <div class="flex flex-row flex-sm-row gap-3 justify-center lg:justify-start">
-              <a href="#cta-section" class="btn btn-gold inline-flex items-center justify-center gap-2">
-                <i class="bi bi-whatsapp"></i> Get Instant ID on WhatsApp
-              </a>
-              <a href="#cta-section"
-                class="btn btn-gold-outline inline-flex items-center justify-center gap-2">
-                <i class="bi bi-phone"></i> Open Web App Version
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Social Proof, Live Stats & Recent Winners Section -->
-
-    <!-- ═══════════════════════════════════════════════════════════
-     SECTION 9 — STATISTICS (LEAGUES + WINNERS SELECTOR)
-     ═══════════════════════════════════════════════════════════ -->
-    <section id="leagues">
-      <div class="glow-orb glow-purple" style="width:500px;height:500px;bottom:0;right:-100px" aria-hidden="true"></div>
-
-      <div class="container position-relative" style="z-index:5">
-
-        <!-- Header -->
-        <div class="text-center mb-12 reveal-up">
-          <span class="section-tag">Leaderboards &amp; Statistics</span>
-          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">3 LEAGUES <span
-              class="gold-text">REEDYBOOK</span><br class="hidden sm:block" /> GAMES CHALLENGE</h2>
-          <p style="color:var(--text-muted); max-width:650px; margin:0 auto;">Rankings are calculated based on your
-            activity on the ReedyBook platform. Compete in your league for monthly prizes.</p>
-        </div>
-
-        <!-- League Cards -->
-        <div class="flex flex-wrap -mx-4 gap-y-6 mb-12">
-
-          <!-- League I -->
-          <div class="lg:w-1/3 px-4 reveal-up" style="transition-delay:0.1s">
-            <div class="league-card h-full flex flex-col">
-              <div class="league-head pink-head flex items-center gap-3">
-                <span class="league-icon-wrap"><i class="bi bi-trophy-fill"></i></span>
-                <div>
-                  <div class="league-title">League I Ranking</div>
-                  <div class="league-prize-subtitle">Prize Pool: ₹2,00,000</div>
-                </div>
-              </div>
-              <div class="league-subhead uppercase">Pokerstars · PokerMatch</div>
-              <div class="table-responsive flex-grow">
-                <table class="league-table">
-                  <thead>
-                    <tr>
-                      <th>#</th>
-                      <th>Username</th>
-                      <th>Points</th>
-                      <th>Prize</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><span class="rank-badge rank-1">1</span></td>
-                      <td>Player_01</td>
-                      <td>1,400</td>
-                      <td>₹10,000</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-2">2</span></td>
-                      <td>Player_02</td>
-                      <td>1,200</td>
-                      <td>₹7,500</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-3">3</span></td>
-                      <td>Player_03</td>
-                      <td>1,050</td>
-                      <td>₹5,000</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-other">4</span></td>
-                      <td>Player_04</td>
-                      <td>900</td>
-                      <td>₹3,000</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-other">5</span></td>
-                      <td>Player_05</td>
-                      <td>780</td>
-                      <td>₹1,500</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="league-foot">
-                <div class="league-status-info text-left">
-                  <strong>Participating Statuses:</strong>
-                  <span>Known, Outstanding, Expert, Guru, Elite, Legend.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- League II -->
-          <div class="lg:w-1/3 px-4 reveal-up" style="transition-delay:0.2s">
-            <div class="league-card h-full flex flex-col">
-              <div class="league-head purple-head flex items-center gap-3">
-                <span class="league-icon-wrap"><i class="bi bi-trophy-fill"></i></span>
-                <div>
-                  <div class="league-title">League II Ranking</div>
-                  <div class="league-prize-subtitle">Prize Pool: ₹1,00,000</div>
-                </div>
-              </div>
-              <div class="league-subhead uppercase">PokerStars · Unibet · 888poker</div>
-              <div class="table-responsive flex-grow">
-                <table class="league-table">
-                  <thead>
-                    <tr>
-                      <th>#</th>
-                      <th>Username</th>
-                      <th>Points</th>
-                      <th>Prize</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><span class="rank-badge rank-1">1</span></td>
-                      <td>Creator_01</td>
-                      <td>1,340</td>
-                      <td>₹5,000</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-2">2</span></td>
-                      <td>Creator_02</td>
-                      <td>1,180</td>
-                      <td>₹3,500</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-3">3</span></td>
-                      <td>Creator_03</td>
-                      <td>1,020</td>
-                      <td>₹2,500</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-other">4</span></td>
-                      <td>Creator_04</td>
-                      <td>860</td>
-                      <td>₹1,500</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-other">5</span></td>
-                      <td>Creator_05</td>
-                      <td>740</td>
-                      <td>₹750</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="league-foot">
-                <div class="league-status-info text-left">
-                  <strong>Participating Statuses:</strong>
-                  <span>Lover, Respected.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- League III -->
-          <div class="lg:w-1/3 px-4 reveal-up" style="transition-delay:0.3s">
-            <div class="league-card h-full flex flex-col">
-              <div class="league-head blue-head flex items-center gap-3">
-                <span class="league-icon-wrap"><i class="bi bi-trophy-fill"></i></span>
-                <div>
-                  <div class="league-title">League III Ranking</div>
-                  <div class="league-prize-subtitle">Prize Pool: ₹50,000</div>
-                </div>
-              </div>
-              <div class="league-subhead uppercase">Novibet · Unzipped</div>
-              <div class="table-responsive flex-grow">
-                <table class="league-table">
-                  <thead>
-                    <tr>
-                      <th>#</th>
-                      <th>Username</th>
-                      <th>Points</th>
-                      <th>Prize</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><span class="rank-badge rank-1">1</span></td>
-                      <td>Blogger_01</td>
-                      <td>1,100</td>
-                      <td>₹2,000</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-2">2</span></td>
-                      <td>Blogger_02</td>
-                      <td>980</td>
-                      <td>₹1,500</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-3">3</span></td>
-                      <td>Blogger_03</td>
-                      <td>850</td>
-                      <td>₹1,000</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-other">4</span></td>
-                      <td>Blogger_04</td>
-                      <td>720</td>
-                      <td>₹750</td>
-                    </tr>
-                    <tr>
-                      <td><span class="rank-badge rank-other">5</span></td>
-                      <td>Blogger_05</td>
-                      <td>640</td>
-                      <td>₹500</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="league-foot">
-                <div class="league-status-info text-left">
-                  <strong>Participating Statuses:</strong>
-                  <span>Novice, Enthusiastic.</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Note -->
-        <p class="text-center mt-6 mb-12 reveal-up"
-          style="font-size:0.85rem; color:var(--text-dim); max-width:650px; margin-left:auto; margin-right:auto;">
-          Rankings update daily. Prizes are distributed monthly. <strong style="color:var(--gold)">A higher ranking in
-            any month guarantees a prize.</strong>
-        </p>
-
-        <!-- INTEGRATED WINNERS SECTION DATA -->
-        <div id="winners" class="flex flex-wrap -mx-5 gap-y-12 items-center pt-12 border-t border-gold/20 border-opacity-10">
-          <!-- Visual -->
-          <div class="lg:w-1/2 px-4 text-center reveal-left">
-            <div class="position-relative inline-block">
-              <div class="glow-orb glow-gold" style="top:50%;left:50%;transform:translate(-50%,-50%);position:absolute"
-                aria-hidden="true"></div>
-              <img src="IMG/trophy_nominations.png" alt="Golden winner trophy statue"
-                class="w-full rounded-5 position-relative" style="z-index:2" />
-            </div>
-          </div>
-
-          <!-- Content -->
-          <div class="lg:w-1/2 px-4 reveal-right">
-            <span class="section-tag">Judging Criteria</span>
-            <h2 class="mb-6" style="font-size:clamp(1.8rem,4vw,2.8rem)">
-              HOW ARE <span class="gold-text">WINNERS</span><br />DETERMINED?
-            </h2>
-            <p class="mb-6" style="color:var(--text-muted); line-height:1.75;">
-              Winners are selected through a rigorous process combining editorial review, audience engagement metrics,
-              and platform activity scores.
-            </p>
-
-            <!-- Rules -->
-            <div class="rule-card">
-              <span class="rule-icon"><i class="bi bi-bullseye text-gold"></i></span>
-              <div><strong>Nominations</strong><span>Points are distributed based on editorial ranking. First place gets
-                  the highest prize, scaling down for subsequent positions.</span></div>
-            </div>
-            <div class="rule-card">
-              <span class="rule-icon"><i class="bi bi-bar-chart-line-fill text-gold"></i></span>
-              <div><strong>Leagues</strong><span>Rankings by monthly activity — posts, reader engagement, views,
-                  comments, and overall quality.</span></div>
-            </div>
-            <div class="rule-card">
-              <span class="rule-icon"><i class="bi bi-patch-check-fill text-gold"></i></span>
-              <div><strong>Eligibility</strong><span>All content must be original, published during the competition
-                  period, and adhere to community guidelines.</span></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
     <!-- ═══════════════════════════════════════════════════════════
      SECTION 10 — TESTIMONIALS
      ═══════════════════════════════════════════════════════════ -->
     <section id="testimonials">
       <div class="container">
-        
 
-         <div class="text-center mb-12 reveal-up">
+        <div class="text-center mb-12 reveal-up">
           <span class="section-tag">Winner Testimonials</span>
-          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">WHAT OUR <span class="gold-text">WINNERS</span> SAY </h2>
-          <p style="color:var(--text-muted);max-width:550px;margin:0 auto">
+          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">WHAT OUR <span class="gold-text">WINNERS</span> SAY
+          </h2>
+          <p style="color:var(--body-text-gray);max-width:550px;margin:0 auto">
             We build features that empower players and set new milestones in the online gaming market.
           </p>
         </div>
@@ -1313,11 +1177,11 @@
     <section id="faq">
       <div class="container">
 
-
-         <div class="text-center mb-12 reveal-up">
+        <div class="text-center mb-12 reveal-up">
           <span class="section-tag">Help Desk</span>
-          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">FREQUENTLY ASKED <span class="gold-text">QUESTIONS</span> SAY </h2>
-          <p style="color:var(--text-muted);max-width:550px;margin:0 auto">
+          <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">FREQUENTLY ASKED <span
+              class="gold-text">QUESTIONS</span> SAY </h2>
+          <p style="color:var(--body-text-gray);max-width:550px;margin:0 auto">
             Got questions? We've got answers. Explore our FAQ section to start playing.
           </p>
         </div>
@@ -1327,11 +1191,11 @@
             <div class="faq-accordion" id="faqAccordion">
               <div class="faq-item">
                 <button class="faq-btn active" type="button">
-                    How do I get my Reddy Book Betting ID?
-                  </button>
+                  How do I get my Reddy Book Betting ID?
+                </button>
                 <div class="faq-body" style="max-height: 1000px;">
                   <div class="faq-body-inner">
-                    
+
                     It is extremely simple! Click on the "Sign Up Now" or "Get Instant ID" buttons, which will open a
                     secure link to connect with our support agents. We will set up your betting login credentials in
                     under 60 seconds.
@@ -1340,11 +1204,11 @@
               </div>
               <div class="faq-item">
                 <button class="faq-btn" type="button">
-                    What are the deposit methods and limits?
-                  </button>
+                  What are the deposit methods and limits?
+                </button>
                 <div class="faq-body">
                   <div class="faq-body-inner">
-                    
+
                     We support a wide range of safe payment channels including UPI, Google Pay, PhonePe, Paytm, IMPS
                     NetBanking, and Crypto (Bitcoin, USDT). Minimum deposit starts at just ₹500, with zero setup fees.
                   </div>
@@ -1352,11 +1216,11 @@
               </div>
               <div class="faq-item">
                 <button class="faq-btn" type="button">
-                    How fast are withdrawal payouts settled?
-                  </button>
+                  How fast are withdrawal payouts settled?
+                </button>
                 <div class="faq-body">
                   <div class="faq-body-inner">
-                    
+
                     We take pride in our rapid withdrawals. Once requested, your payout is processed securely and
                     credited to your verified bank or wallet via UPI in under 15 minutes, 24/7.
                   </div>
@@ -1364,11 +1228,11 @@
               </div>
               <div class="faq-item">
                 <button class="faq-btn" type="button">
-                    Is the Back and Lay betting exchange safe?
-                  </button>
+                  Is the Back and Lay betting exchange safe?
+                </button>
                 <div class="faq-body">
                   <div class="faq-body-inner">
-                    
+
                     Yes, absolutely. A peer-to-peer exchange is the safest way to bet because you lay odds or back
                     outcomes directly against other platform users. We act as a secure, licensed escrow to match bets
                     fairly.
@@ -1377,11 +1241,11 @@
               </div>
               <div class="faq-item">
                 <button class="faq-btn" type="button">
-                    What casino games can I play?
-                  </button>
+                  What casino games can I play?
+                </button>
                 <div class="faq-body">
                   <div class="faq-body-inner">
-                    
+
                     Reddy Book features a full online live casino suite. Play interactive Roulette, Baccarat, Blackjack,
                     Teen Patti, Andar Bahar, and premium slots 24/7 with professional live dealers streaming in HD.
                   </div>
@@ -1399,23 +1263,21 @@
         <div class="cta-glass-card text-center reveal-up">
           <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3.2rem)">READY TO CLAIM YOUR <span class="gold-text">100%
               BONUS</span>?</h2>
-          <p class="mb-12 mx-auto" style="color:var(--text-muted);max-width:620px">
+          <p class="mb-12 mx-auto" style="color:var(--body-text-gray);max-width:620px">
             Join Reddy Book today, claim your 100% Welcome Bonus on your first deposit, and start backing or laying bets
             with lightning-fast payouts!
           </p>
-          <div class="flex flex-col flex-md-row gap-4 justify-center items-center">
-            <a href="https://wa.me/919999999999" target="_blank"
-              class="btn btn-gold cta-glow-pulse inline-flex items-center gap-2"
+          <div class="flex flex-md-row gap-4 justify-center items-center">
+            <a href="https://wa.me/919999999999" target="_blank" class="btn btn-gold  inline-flex items-center gap-2"
               style="font-size:1rem;padding:16px 42px">
               <i class="bi bi-whatsapp" style="font-size:1.2rem"></i> Get Instant ID on WhatsApp
             </a>
-            <a href="https://t.me/reedybook" target="_blank"
-              class="btn btn-gold-outline inline-flex items-center gap-2"
+            <a href="https://t.me/reedybook" target="_blank" class="btn btn-gold-outline inline-flex items-center gap-2"
               style="font-size:1rem;padding:14px 40px">
               <i class="bi bi-telegram" style="font-size:1.2rem"></i> Join Official Telegram
             </a>
           </div>
-          <div class="mt-6" style="color:var(--text-faint);font-size:.75rem">
+          <div class="mt-10" style="font-size:.75rem">
             <span class="mx-2"><i class="bi bi-shield-check text-gold"></i> 100% Trusted Platform</span>
             <span class="mx-2"><i class="bi bi-lightning-fill text-gold"></i> Instant Payouts</span>
             <span class="mx-2"><i class="bi bi-people-fill text-gold"></i> 12,000+ Active Players</span>
@@ -1426,56 +1288,72 @@
   </main>
 
   <!-- Footer with trust indicators -->
-  <footer id="footer">
+  <footer id="footer"
+    style="padding-top: 80px; padding-bottom: 30px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
     <div class="container">
-      <div class="flex flex-wrap -mx-4 gap-y-6 lg:-mx-5 lg:gap-y-12 mb-12">
-        <div class="lg:w-5/12 px-4">
-          <img src="IMG/Logo.png" alt="Reddy Book"
-            style="height:48px;margin-bottom:18px;filter:drop-shadow(0 0 12px rgba(255,213,74,.35))">
-          <p style="color:var(--text-dim);font-size:.88rem;max-width:380px;line-height:1.7">
-            Reddy Book is the industry-leading Sports Betting and Casino Exchange. Back &amp; lay your bets on top
-            leagues with the absolute best liquidity and instant UPI withdrawal times.
+      <div class="flex flex-wrap -mx-4 gap-y-10 lg:-mx-5 lg:gap-y-12 mb-12">
+        <!-- Col 1 -->
+        <div class="w-full lg:w-4/12 px-4">
+          <img src="IMG/Logo.png" alt="Reddy Book" style="height:32px;margin-bottom:20px;">
+          <p style="color:var(--body-text-dim);font-size:.88rem;max-width:380px;line-height:1.7;margin-bottom:24px;">
+            Experience premium sports betting, live casino environments, cricket exchange indices, instant deposits, and
+            lightning-fast withdrawals with absolute end-to-end multi-layer structural security parameters.
           </p>
-        </div>
-        <div class="sm:w-1/2 lg:w-1/4 px-4">
-          <div class="footer-title">Payment Partners</div>
-          <div class="payment-grid">
-            <div class="payment-badge"><i class="bi bi-phone-fill"></i> UPI</div>
-            <div class="payment-badge"><i class="bi bi-bank2"></i> NetBanking</div>
-            <div class="payment-badge"><i class="bi bi-currency-bitcoin"></i> Crypto</div>
-            <div class="payment-badge"><i class="bi bi-credit-card-2-front-fill"></i> Cards</div>
+          <div class="flex gap-3">
+            <a href="#" class="footer-social-box"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-telegram"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-youtube"></i></a>
           </div>
         </div>
-        <div class="sm:w-1/2 lg:w-1/3 px-4">
-          <div class="footer-title">Customer Support</div>
-          <p style="color:var(--text-dim);font-size:.88rem;line-height:1.7" class="mb-2">
-            Get instant support 24/7/365. Our dedicated customer service agents are ready to assist you.
-          </p>
-          <a href="https://wa.me/919999999999" target="_blank"
-            style="text-decoration:none; color:var(--gold); font-weight:700;">
-            <i class="bi bi-whatsapp"></i> Live Chat Support
-          </a>
-          <br>
-          <span style="color:var(--text-faint); font-size:0.8rem;">Email: support@reddybook.club</span>
+        <!-- Col 2 -->
+        <div class="w-full sm:w-1/3 lg:w-2/12 px-4">
+          <div class="footer-title-modern">QUICK LINKS</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-3">
+            <li><a href="#" class="footer-link-modern">Home</a></li>
+            <li><a href="#about" class="footer-link-modern">About Us</a></li>
+            <li><a href="#services" class="footer-link-modern">Services</a></li>
+            <li><a href="#games" class="footer-link-modern">Games</a></li>
+            <li><a href="#contact" class="footer-link-modern">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div class="w-full sm:w-1/3 lg:w-3/12 px-4">
+          <div class="footer-title-modern">POLICIES</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-3">
+            <li><a href="#" class="footer-link-modern">Terms &amp; Conditions</a></li>
+            <li><a href="#" class="footer-link-modern">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link-modern">Cookie Policy</a></li>
+            <li><a href="#" class="footer-link-modern">Responsible Gaming</a></li>
+          </ul>
+        </div>
+        <!-- Col 4 -->
+        <div class="w-full sm:w-1/3 lg:w-3/12 px-4">
+          <div class="footer-title-modern">CONTACT US</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-4">
+            <li class="footer-contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>info@reddybook.com</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>+91 98765 43210</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Chennai, Tamil Nadu</span>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="pt-6 border-t border-gray-700/30 border-opacity-25" style="font-size:.78rem;color:var(--text-dim)">
-        <p class="mb-2">⚖️ <strong>Responsible Gaming:</strong> We are committed to responsible gaming. Players must be
-          18+ to register. Play within your limits.</p>
-        <div class="flex flex-col flex-sm-row items-center justify-between gap-3 pt-2">
-          <p class="mb-0">© 2026 Reddy Book Exchange. All rights reserved. | Developed by <span class="gold-text">Murali Theme</span></p>
-          <div class="flex gap-4">
-            <a href="#" class="footer-link" style="padding:0">Privacy Policy</a>
-            <a href="#" class="footer-link" style="padding:0">Terms &amp; Conditions</a>
-            <a href="#" class="footer-link" style="padding:0">Responsible Play</a>
-          </div>
-        </div>
+      <div class="pt-8 border-t border-gray-800 text-center" style="font-size:.85rem;color:var(--body-text-dim);">
+        <p class="mb-0">© 2026 Reddy Book. All Rights Reserved. Built for high performance gameplay structures.</p>
       </div>
     </div>
   </footer>
 
-  
   <!-- Lenis Smooth Scroll -->
   <script src="https://unpkg.com/lenis@1.1.15/dist/lenis.min.js"></script>
   <script>
@@ -1526,17 +1404,6 @@
       })
     }, { threshold: .5 });
     document.querySelectorAll("[data-count]").forEach(e => cObs.observe(e));
-
-    // Hero particles generator
-    (function () {
-      const e = document.getElementById("heroParticles");
-      if (e) for (let t = 0; t < 22; t++) {
-        const t = document.createElement("div");
-        t.className = "particle";
-        const n = 4 * Math.random() + 2;
-        t.style.cssText = "width:" + n + "px;height:" + n + "px;left:" + 100 * Math.random() + "%;animation-duration:" + (14 * Math.random() + 10) + "s;animation-delay:-" + 10 * Math.random() + "s;opacity:" + (.5 * Math.random() + .25) + ";", e.appendChild(t)
-      }
-    })();
 
     // Smooth scroll for anchors via Lenis
     document.querySelectorAll('a[href^="#"]').forEach(e => {

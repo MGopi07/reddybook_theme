@@ -10,19 +10,19 @@
     <script src="JS/tailwind.js"></script>
   <style type="text/tailwindcss">
     @theme {
-      --color-gold: var(--gold);
-      --color-gold-light: var(--gold-light);
-      --color-gold-mid: var(--gold-mid);
-      --color-gold-dark: var(--gold-dark);
-      --color-gold-deep: var(--gold-deep);
-      --color-bg-dark: var(--bg-dark);
-      --color-bg-primary: var(--bg-primary);
-      --color-bg-secondary: var(--bg-secondary);
-      --color-card-bg: var(--card-bg);
-      --color-card-bg-2: var(--card-bg-2);
-      --color-muted: var(--text-muted);
-      --color-dim: var(--text-dim);
-      --color-faint: var(--text-faint);
+      --color-gold: var(--gold-primary);
+      --color-gold-light: var(--gold-bright);
+      --color-gold-mid: var(--gold-primary);
+      --color-gold-dark: var(--gold-primary);
+      --color-gold-deep: var(--gold-primary);
+      --color-bg-dark: var(--bg-layer-a);
+      --color-bg-primary: var(--bg-layer-b);
+      --color-bg-secondary: var(--bg-layer-c);
+      --color-card-bg: var(--bg-card-dark);
+      --color-card-bg-2: var(--bg-card-dark);
+      --color-muted: var(--body-text-gray);
+      --color-dim: var(--body-text-dim);
+      --color-faint: var(--body-text-dim);
 
       --font-heading: var(--font-heading);
       --font-body: var(--font-body);
@@ -39,7 +39,7 @@
 
 <body>
   <!-- Navigation Header -->
-  <nav id="mainNavbar" class="fixed-top w-full z-50">
+  <nav id="mainNavbar" class="w-full z-50">
     <div class="container flex items-center justify-between">
       <a class="navbar-brand" href="index.html">
         <img src="IMG/Logo.png" alt="Reddy Book">
@@ -92,15 +92,14 @@
   <main>
     <!-- Page Hero Section -->
     <section class="page-hero">
-      <div class="particles-container" id="heroParticles" aria-hidden="true"></div>
-      <div class="container position-relative" style="z-index:10">
+            <div class="container position-relative" style="z-index:10">
         <div class="flex flex-wrap -mx-5 gap-y-12 items-center">
           <div class="lg:w-1/2 px-4 text-center lg:text-left reveal-left">
             <span class="section-tag mb-4">⚡ Services Overview</span>
             <h1 class="mb-6" style="font-size:clamp(2rem, 5vw, 3.8rem); font-family:var(--font-heading); font-weight:900;">
               EXCHANGE & CASINO <span class="gold-text">SOLUTIONS</span>
             </h1>
-            <p style="color:var(--text-dim); font-size:1.1rem; line-height:1.7; max-width:540px;" class="mb-6">
+            <p style="color:var(--body-text-dim); font-size:1.1rem; line-height:1.7; max-width:540px;" class="mb-6">
               Access peer-to-peer liquidity endpoints, HD live-streamed table rooms, custom risk configurations, and instant credit accounts.
             </p>
             <div class="flex flex-wrap justify-center lg:justify-start gap-3">
@@ -113,7 +112,7 @@
           <div class="lg:w-1/2 px-4 text-center reveal-right">
             <div class="glass-card p-6 bordergold" style="max-width:500px; margin:0 auto;">
               <h4 class="gold-text mb-4" style="font-family:var(--font-heading); font-weight:800;">AUTO SETTLEMENTS</h4>
-              <p style="color:var(--text-muted); font-size:0.9rem;" class="mb-0">
+              <p style="color:var(--body-text-gray); font-size:0.9rem;" class="mb-0">
                 Our automatic payout engine manages withdrawals and updates ledgers within 2 minutes flat, with no document hurdles.
               </p>
             </div>
@@ -123,12 +122,12 @@
     </section>
 
     <!-- Services Grid Section -->
-    <section class="py-12" style="background: rgba(13, 4, 25, 0.5)">
+    <section class="py-12" style="background: rgb(17 17 17);">
       <div class="container py-6">
         <div class="text-center mb-12 reveal-up">
           <span class="section-tag">🛠️ Core Offerings</span>
           <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">OUR PREMIUM <span class="gold-text">SERVICES</span></h2>
-          <p style="color:var(--text-muted);max-width:550px;margin:0 auto">
+          <p style="color:var(--body-text-gray);max-width:550px;margin:0 auto">
             We deliver state-of-the-art systems built specifically for high liquidity and competitive margins.
           </p>
         </div>
@@ -141,7 +140,7 @@
                 <i class="bi bi-shuffle"></i>
               </div>
               <h5 style="color:var(--text-white); font-weight:700;" class="mb-4">P2P Sports Exchange</h5>
-              <p style="color:var(--text-dim); font-size:0.85rem; line-height:1.6;">
+              <p style="color:var(--body-text-dim); font-size:0.85rem; line-height:1.6;">
                 Back and lay live cricket, soccer, and tennis markets. Match bet allocations against other players instead of the bookmaker.
               </p>
             </div>
@@ -153,7 +152,7 @@
                 <i class="bi bi-suit-spade-fill"></i>
               </div>
               <h5 style="color:var(--text-white); font-weight:700;" class="mb-4">Live Casino Suites</h5>
-              <p style="color:var(--text-dim); font-size:0.85rem; line-height:1.6;">
+              <p style="color:var(--body-text-dim); font-size:0.85rem; line-height:1.6;">
                 HD video streams of live dealer casino action. Play classic games like Teen Patti, Andar Bahar, Roulette, Poker, and Slots.
               </p>
             </div>
@@ -165,7 +164,7 @@
                 <i class="bi bi-whatsapp"></i>
               </div>
               <h5 style="color:var(--text-white); font-weight:700;" class="mb-4">60s Account Setup</h5>
-              <p style="color:var(--text-dim); font-size:0.85rem; line-height:1.6;">
+              <p style="color:var(--body-text-dim); font-size:0.85rem; line-height:1.6;">
                 WhatsApp support agents process and launch your premium Betting ID instantly. No complicated verification portals.
               </p>
             </div>
@@ -177,7 +176,7 @@
                 <i class="bi bi-clock-history"></i>
               </div>
               <h5 style="color:var(--text-white); font-weight:700;" class="mb-4">2-Minute Cashout</h5>
-              <p style="color:var(--text-dim); font-size:0.85rem; line-height:1.6;">
+              <p style="color:var(--body-text-dim); font-size:0.85rem; line-height:1.6;">
                 UPI, Paytm, and NetBanking withdrawals are credited directly to your bank account with automatic payout processing.
               </p>
             </div>
@@ -192,7 +191,7 @@
         <div class="text-center mb-12 reveal-up">
           <span class="section-tag">📊 Platform Matchup</span>
           <h2 class="mb-4" style="font-size:clamp(1.8rem,4vw,3rem)">REDDY VS <span class="gold-text">TRADITIONAL</span></h2>
-          <p style="color:var(--text-muted);max-width:550px;margin:0 auto">
+          <p style="color:var(--body-text-gray);max-width:550px;margin:0 auto">
             See why professional sports and casino players choose our interactive exchange model.
           </p>
         </div>
@@ -209,28 +208,28 @@
             <tbody>
               <tr>
                 <td style="color:var(--text-white); font-weight:600;">Back &amp; Lay Bets</td>
-                <td style="color:var(--text-muted);">❌ Not Supported (Back Only)</td>
-                <td style="color:var(--gold); font-weight:700;">✅ Fully Supported</td>
+                <td style="color:var(--body-text-gray);">❌ Not Supported (Back Only)</td>
+                <td style="color:var(--gold-primary); font-weight:700;">✅ Fully Supported</td>
               </tr>
               <tr>
                 <td style="color:var(--text-white); font-weight:600;">Odds Margin</td>
-                <td style="color:var(--text-muted);">High Bookmaker Margins</td>
-                <td style="color:var(--gold); font-weight:700;">Lowest Commissions (Low Vig)</td>
+                <td style="color:var(--body-text-gray);">High Bookmaker Margins</td>
+                <td style="color:var(--gold-primary); font-weight:700;">Lowest Commissions (Low Vig)</td>
               </tr>
               <tr>
                 <td style="color:var(--text-white); font-weight:600;">Account Setup</td>
-                <td style="color:var(--text-muted);">Slow (Takes days with KYC verification)</td>
-                <td style="color:var(--gold); font-weight:700;">Instant (Under 60s via WhatsApp)</td>
+                <td style="color:var(--body-text-gray);">Slow (Takes days with KYC verification)</td>
+                <td style="color:var(--gold-primary); font-weight:700;">Instant (Under 60s via WhatsApp)</td>
               </tr>
               <tr>
                 <td style="color:var(--text-white); font-weight:600;">Withdrawal Time</td>
-                <td style="color:var(--text-muted);">24 to 72 Hours processing queue</td>
-                <td style="color:var(--gold); font-weight:700;">Instant (Under 2 minutes via UPI)</td>
+                <td style="color:var(--body-text-gray);">24 to 72 Hours processing queue</td>
+                <td style="color:var(--gold-primary); font-weight:700;">Instant (Under 2 minutes via UPI)</td>
               </tr>
               <tr>
                 <td style="color:var(--text-white); font-weight:600;">Live Casino Streams</td>
-                <td style="color:var(--text-muted);">Limited tables, high lag</td>
-                <td style="color:var(--gold); font-weight:700;">HD 24/7 tables with native dealers</td>
+                <td style="color:var(--body-text-gray);">Limited tables, high lag</td>
+                <td style="color:var(--gold-primary); font-weight:700;">HD 24/7 tables with native dealers</td>
               </tr>
             </tbody>
           </table>
@@ -243,12 +242,12 @@
      >
       <div class="particles-container" id="ctaParticles" aria-hidden="true"></div>
       <div class="container position-relative" style="z-index: 10">
-        <div class="glass-card py-12 px-6 max-width-700 mx-auto bordergold reveal-up">
+        <div class="glass-card py-12 px-6 mx-auto bordergold reveal-up">
           <span class="section-tag mb-2">🎁 Welcome Offer</span>
           <h2 style="font-size:clamp(1.6rem, 4vw, 2.5rem);font-family:var(--font-heading);font-weight:900" class="mb-4">
             KICKSTART YOUR <span class="gold-text">WINNING STREAK!</span>
           </h2>
-          <p class="mb-6 mx-auto" style="color:var(--text-dim);max-width:550px">
+          <p class="mb-6 mx-auto" style="color:var(--body-text-dim);max-width:550px">
             Join today and claim your 100% Welcome Bonus on your very first deposit. Setup takes less than a minute.
           </p>
           <a href="https://wa.me/919999999999" target="_blank"
@@ -262,56 +261,72 @@
   </main>
 
   <!-- Footer -->
-  <footer id="footer">
+  <footer id="footer" style="padding-top: 80px; padding-bottom: 30px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 60px;">
     <div class="container">
-      <div class="flex flex-wrap -mx-4 gap-y-6 lg:-mx-5 lg:gap-y-12 mb-12">
-        <div class="lg:w-5/12 px-4">
+      <div class="flex flex-wrap -mx-4 gap-y-10 lg:-mx-5 lg:gap-y-12 mb-12">
+        <!-- Col 1 -->
+        <div class="w-full lg:w-4/12 px-4">
           <img src="IMG/Logo.png" alt="Reddy Book"
-            style="height:48px;margin-bottom:18px;filter:drop-shadow(0 0 12px rgba(255,213,74,.35))">
-          <p style="color:var(--text-dim);font-size:.88rem;max-width:380px;line-height:1.7">
-            Reddy Book is the industry-leading Sports Betting and Casino Exchange. Back &amp; lay your bets on top
-            leagues with the absolute best liquidity and instant UPI withdrawal times.
+            style="height:32px;margin-bottom:20px;">
+          <p style="color:var(--body-text-dim);font-size:.88rem;max-width:380px;line-height:1.7;margin-bottom:24px;">
+            Experience premium sports betting, live casino environments, cricket exchange indices, instant deposits, and lightning-fast withdrawals with absolute end-to-end multi-layer structural security parameters.
           </p>
-        </div>
-        <div class="sm:w-1/2 lg:w-1/4 px-4">
-          <div class="footer-title">Payment Partners</div>
-          <div class="payment-grid">
-            <div class="payment-badge"><i class="bi bi-phone-fill"></i> UPI</div>
-            <div class="payment-badge"><i class="bi bi-bank2"></i> NetBanking</div>
-            <div class="payment-badge"><i class="bi bi-currency-bitcoin"></i> Crypto</div>
-            <div class="payment-badge"><i class="bi bi-credit-card-2-front-fill"></i> Cards</div>
+          <div class="flex gap-3">
+            <a href="#" class="footer-social-box"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-telegram"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-box"><i class="bi bi-youtube"></i></a>
           </div>
         </div>
-        <div class="sm:w-1/2 lg:w-1/3 px-4">
-          <div class="footer-title">Customer Support</div>
-          <p style="color:var(--text-dim);font-size:.88rem;line-height:1.7" class="mb-2">
-            Get instant support 24/7/365. Our dedicated customer service agents are ready to assist you.
-          </p>
-          <a href="https://wa.me/919999999999" target="_blank"
-            style="text-decoration:none; color:var(--gold); font-weight:700;">
-            <i class="bi bi-whatsapp"></i> Live Chat Support
-          </a>
-          <br>
-          <span style="color:var(--text-faint); font-size:0.8rem;">Email: support@reddybook.club</span>
+        <!-- Col 2 -->
+        <div class="w-full sm:w-1/3 lg:w-2/12 px-4">
+          <div class="footer-title-modern">QUICK LINKS</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-3">
+            <li><a href="#" class="footer-link-modern">Home</a></li>
+            <li><a href="#about" class="footer-link-modern">About Us</a></li>
+            <li><a href="#services" class="footer-link-modern">Services</a></li>
+            <li><a href="#games" class="footer-link-modern">Games</a></li>
+            <li><a href="#contact" class="footer-link-modern">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div class="w-full sm:w-1/3 lg:w-3/12 px-4">
+          <div class="footer-title-modern">POLICIES</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-3">
+            <li><a href="#" class="footer-link-modern">Terms &amp; Conditions</a></li>
+            <li><a href="#" class="footer-link-modern">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link-modern">Cookie Policy</a></li>
+            <li><a href="#" class="footer-link-modern">Responsible Gaming</a></li>
+          </ul>
+        </div>
+        <!-- Col 4 -->
+        <div class="w-full sm:w-1/3 lg:w-3/12 px-4">
+          <div class="footer-title-modern">CONTACT US</div>
+          <ul class="list-none p-0 m-0 flex flex-col gap-4">
+            <li class="footer-contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>info@reddybook.com</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>+91 98765 43210</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Chennai, Tamil Nadu</span>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="pt-6 border-t border-gray-700/30 border-opacity-25" style="font-size:.78rem;color:var(--text-dim)">
-        <p class="mb-2">⚖️ <strong>Responsible Gaming:</strong> We are committed to responsible gaming. Players must be
-          18+ to register. Play within your limits.</p>
-        <div class="flex flex-col flex-sm-row items-center justify-between gap-3 pt-2">
-          <p class="mb-0">© 2026 Reddy Book Exchange. All rights reserved. | Developed by <span class="gold-text">Murali Theme</span></p>
-          <div class="flex gap-4">
-            <a href="#" class="footer-link" style="padding:0">Privacy Policy</a>
-            <a href="#" class="footer-link" style="padding:0">Terms &amp; Conditions</a>
-            <a href="#" class="footer-link" style="padding:0">Responsible Play</a>
-          </div>
-        </div>
+      <div class="pt-8 border-t border-gray-800 text-center"
+        style="font-size:.85rem;color:var(--body-text-dim);">
+        <p class="mb-0">© 2026 Reddy Book. All Rights Reserved. Built for high performance gameplay structures.</p>
       </div>
     </div>
   </footer>
 
-  
   <!-- Lenis Smooth Scroll -->
   <script src="https://unpkg.com/lenis@1.1.15/dist/lenis.min.js"></script>
   <script>
@@ -322,9 +337,22 @@
       autoRaf: true
     });
 
-    // Navbar scroll background change
+        // Navbar scroll sticky + animation on scroll start
     const nav = document.getElementById("mainNavbar");
-    window.addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 60), { passive: !0 });
+    let wasScrolled = false;
+    function onNavScroll() {
+      const isScrolled = window.scrollY > 60;
+      if (isScrolled && !wasScrolled) {
+        nav.classList.remove("scrolled");
+        void nav.offsetWidth;
+        nav.classList.add("scrolled");
+        wasScrolled = true;
+      } else if (!isScrolled && wasScrolled) {
+        nav.classList.remove("scrolled");
+        wasScrolled = false;
+      }
+    }
+    window.addEventListener("scroll", onNavScroll, { passive: true });
 
     // Scroll reveal observer
     const revObs = new IntersectionObserver(e => {
@@ -334,16 +362,6 @@
     }, { threshold: .1, rootMargin: "0px 0px -40px 0px" });
     document.querySelectorAll(".reveal-up,.reveal-left,.reveal-right").forEach(e => revObs.observe(e));
 
-    // Hero particles generator
-    (function () {
-      const e = document.getElementById("heroParticles");
-      if (e) for (let t = 0; t < 20; t++) {
-        const t = document.createElement("div");
-        t.className = "particle";
-        const n = 4 * Math.random() + 2;
-        t.style.cssText = "width:" + n + "px;height:" + n + "px;left:" + 100 * Math.random() + "%;animation-duration:" + (14 * Math.random() + 10) + "s;animation-delay:-" + 10 * Math.random() + "s;opacity:" + (.5 * Math.random() + .25) + ";", e.appendChild(t)
-      }
-    })();
   </script>
 
   <!-- Custom Vanilla JS Components -->
